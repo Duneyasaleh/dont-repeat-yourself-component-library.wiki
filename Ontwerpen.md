@@ -1,4 +1,4 @@
-Navigatiecomponent Optimalisatie: Mijn Bijdrage aan de Sprint
+## Navigatiecomponent Optimalisatie: Mijn Bijdrage aan de Sprint
 
 Mijn focus tijdens deze sprint lag op het verfijnen van de navigatie van de website. Aangezien ik eerder al aan dit onderdeel werkte tijdens de vorige sprint, wilde ik het graag grondig afmaken op een manier die het beste bij onze doelen past.
 
